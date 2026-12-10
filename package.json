@@ -1,0 +1,13 @@
+{
+  "name": "exam-week-planner",
+  "version": "2.0.0",
+  "description": "Full-stack Exam Week Planner with Node.js HTTP API, built-in SQLite persistence, and interactive frontend.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node tests/api.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
